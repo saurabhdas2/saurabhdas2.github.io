@@ -2,7 +2,7 @@
 title: "From OpenClaw to Hermes Agent: Building a Reliable 24/7 AI Companion on a Raspberry Pi"
 date: 2026-08-20
 categories:
-  - AI & Automation
+  - Blog
 tags:
   - Raspberry Pi
   - LLM
