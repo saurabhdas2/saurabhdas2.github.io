@@ -51,7 +51,7 @@ While OpenClaw proved the value of a continuous assistant, operational friction 
 
 ## The Switch to Hermes Agent by Nous Research
 
-Transitioning to [Hermes Agent](https://hermes-agent.org/) by [Nous Research](https://nousresearch.com/) (released in February 2026) solved nearly every friction point from day one. Built as a self-improving agent framework, Hermes features a closed learning loop where it creates skills from experience, nudges itself to persist knowledge, and builds a deepening model of the user across sessions. 
+Transitioning to [Hermes Agent](https://hermes-agent.nousresearch.com) by [Nous Research](https://nousresearch.com/) (released in February 2026) solved nearly every friction point from day one. Built as a self-improving agent framework, Hermes features a closed learning loop where it creates skills from experience, nudges itself to persist knowledge, and builds a deepening model of the user across sessions. 
 
 What makes it perfect for a Raspberry Pi is that the Pi only runs the agent's control loop, its SQLite/FTS5 memory, and the messaging channel, while the heavy lifting happens at your cloud LLM provider. The installation was clean, lightweight, and operational in minutes. 
 
