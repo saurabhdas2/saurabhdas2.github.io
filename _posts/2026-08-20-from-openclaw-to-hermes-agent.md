@@ -81,27 +81,4 @@ In upcoming posts, I will break down the exact configuration files, my automated
 
 ---
 *Stay tuned for the next post where we dive into the specific trigger scripts, Telegram bot bindings, and configuration setups on Raspberry Pi.*
-Just like before, I integrated **Hermes Agent directly with Telegram**, utilizing **OpenRouter** as the backend LLM gateway. Telegram serves as the primary conversational command center across my phone and desktop, handling real-time push alerts, task dispatching, and bidirectional workflows.
 
-Not only did Hermes effortlessly absorb **every single use case I had running on OpenClaw**—market updates, astronomy calculations, chess tournament alerts, news, and weather—it pushed far beyond them:
-
-### What Changed Immediately
-
-* **Drop-In Continuity for All Previous Tasks:** Every single workload from stock trackers and complex astronomy visibility formulas to chess schedules carried over seamlessly with zero degradation in accuracy.
-* **Native Telegram Gateway:** Real-time push notifications, bi-directional commands, and fluid message streaming straight into private Telegram chats without socket drops.
-* **Sharp Drop in Token Overhead:** Hermes structures context and tool payloads far more efficiently, cutting daily token consumption noticeably for the exact same query workload.
-* **Rock-Solid Stability:** Zero hanging execution threads; background tasks run reliably 24/7 without locking the conversation interface.
-* **Frictionless Maintenance:** Updates apply cleanly without corrupting the local environment or requiring manual database wipeouts.
-* **Beyond Basics — In-House GTD & Task Automation:** Hermes excels at turning quick natural language prompts into a structured Getting Things Done (GTD) workflow, building knowledge notes, and generating lightweight custom programs/scripts on demand for recurring tasks.
-* **Seamless Triggers & Model Switching:** Background jobs, event triggers, and on-the-fly model switching operate smoothly without losing conversational state or reasoning depth.
-
----
-
-## The Value of an Always-On Assistant
-
-Having a proactive assistant running quietly on low-power local hardware—alerting you on Telegram about tournament matches, computing visibility windows, and managing reminders before you ask—turns AI from a novelty into genuine leverage.
-
-In upcoming posts, I will break down the exact configuration files, my automated trigger setup, and how to build a persistent, self-healing GTD pipeline on edge hardware.
-
----
-*Stay tuned for the next post where we dive into the specific trigger scripts, Telegram bot bindings, and configuration setups on Raspberry Pi.*
