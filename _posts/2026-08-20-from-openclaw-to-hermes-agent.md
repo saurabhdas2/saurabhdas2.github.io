@@ -1,6 +1,6 @@
 ---
 title: "From OpenClaw to Hermes Agent: Building a Reliable 24/7 AI Companion on a Raspberry Pi"
-date: 2026-08-20
+date: 2026-12-20
 categories:
   - Blog
 tags:
@@ -77,8 +77,5 @@ Not only did I effortlessly recreate **every single use case I had running on Op
 
 Having a proactive assistant running quietly on low-power local hardware—alerting you on Telegram about tournament matches, computing visibility windows, and managing reminders before you ask—turns AI from a novelty into genuine leverage.
 
-In upcoming posts, I will break down the exact configuration files, my automated trigger setup, and how to build a persistent, self-healing GTD pipeline on edge hardware.
-
----
-*Stay tuned for the next post where we dive into the specific trigger scripts, Telegram bot bindings, and configuration setups on Raspberry Pi.*
+In the works, how this can help in market surveys, running automated market analysis, life sciences trial monitoring etc.
 
