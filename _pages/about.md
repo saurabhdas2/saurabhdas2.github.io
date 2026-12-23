@@ -3,7 +3,7 @@ permalink: /about/
 title: "About"
 ---
 
-18 years of experience as an IT professional, I currently hold the position of Head of Research & Innovation in Life Sciences Products and serve as an Architect and Product Manager at Tata Consultancy Services, based in Mumbai, India. I hold a Master of Technology (M.Tech) in Software Engineering from BITS, Pilani, and a Bachelor of Technology in Information Technology from Mumbai University.
+20 years of experience as an IT professional, I currently hold the position of Head of Research & Innovation in Life Sciences Products and serve as an Architect and Product Manager at Tata Consultancy Services, based in Mumbai, India. I hold a Master of Technology (M.Tech) in Software Engineering from BITS, Pilani, and a Bachelor of Technology in Information Technology from Mumbai University.
 
 My expertise lies in Data Science, System Architecture, Artificial Intelligence, Automation, and IoT. I am also passionate about programming, particularly in Java and Python.
 
